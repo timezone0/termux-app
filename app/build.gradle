@@ -227,11 +227,11 @@ task downloadBootstraps() {
     doLast {
         def packageVariant = project.ext.packageVariant
         if (packageVariant == "apt.android-7") {
-            def version =  "2026.08.02-r1" + "+" + packageVariant
-            downloadBootstrap("aarch64", "90a352db1c79aa5b6773003553d52c71da68cbe3eca2d277d0c5683d5163e658", version)
-            downloadBootstrap("arm",     "f6bc4a8583166bcb38e0e74d42d6e56fd2f7401a039aa7344f0cd03701dea0bd", version)
-            downloadBootstrap("i686",    "f571d8899253ee6893d349921dcef98a618c50dc0a6b503ca5994c88a23b7f44", version)
-            downloadBootstrap("x86_64",  "c2d9892ff6284ada4943c0234296008098d70a73df3a419987ddd03e58af0424", version)
+            def version =  "2026.12.27-r1" + "+" + packageVariant
+            downloadBootstrap("aarch64", "92cdf1e22687cf116b5d8faac6748c47afc3ebd29ec3d7e8c7502a107aa46554", version)
+            downloadBootstrap("arm",     "ff0d69ffd58ac7eed6ba57cbe2fe1a4bb3183aa2019c00a92b18503f625e030c", version)
+            downloadBootstrap("i686",    "d106c780bac158871b8512b0042fc4cf1f022cbc80479a586750fdbff050eaf3", version)
+            downloadBootstrap("x86_64",  "ac001acaf9d684b9d1a2af9b579968a4e71ce1de78a01d7dd604648f18dab199", version)
         } else if (packageVariant == "apt.android-5") {
             def version = "2025.04.04-r" + "+" + packageVariant
             downloadBootstrap("aarch64", "3154a32a61699db1d34397cc1ec747e40f894312a4df6fad763a3f5c72ffc9c6", version)
